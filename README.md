@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br> Passionate coder 👨‍💻🧠 <br>Good learning experience with C++ and core Data Structures & Algorithms.  <br>My learning journey includes arrays, linked lists, stacks, queues, trees, and graphs.
+<br> I am a passionate coder👨‍💻🧠 <br> i have a good learning experience with C++ and core Data Structures & Algorithms.  <br> My learning journey includes arrays, linked lists, stacks, queues, trees, and graphs.
 <br> I have successfully identified and made clear structured notes for dsa pattern identification by solving 100+ questions in coding platform like Leetcode 
 
 ## 🌐 Socials:
