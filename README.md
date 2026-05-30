@@ -1,6 +1,6 @@
 # 💫 About Me:
-<br>⭐Passionate coder.  <br>Good learning experience with C++ and core Data Structures & Algorithms.  <br>My learning journey includes arrays, linked lists, stacks, queues, trees, and graphs.
-
+<br> Passionate coder 👨‍💻🧠 <br>Good learning experience with C++ and core Data Structures & Algorithms.  <br>My learning journey includes arrays, linked lists, stacks, queues, trees, and graphs.
+<br> I have successfully identified and made clear structured notes for dsa pattern identification by solving 100+ questions in coding platform like Leetcode 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hithaish.ak21) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hithaishk21@gmail.com) 
